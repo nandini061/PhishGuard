@@ -1,0 +1,62 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PhishGuard - URL Detection</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>🛡️ PhishGuard</h1>
+        <p>Phishing URL Detection System</p>
+    </header>
+
+    <main>
+        <h2>Check Website Security</h2>
+
+        <p>
+            Enter a website URL to check whether
+            it looks suspicious or safe.
+        </p>
+
+        <input
+            type="text"
+            id="urlInput"
+            placeholder="Enter website URL here"
+        >
+
+        <button onclick="checkURL()">
+            Scan URL
+        </button>
+
+        <div id="result"></div>
+        <h3>Scan History</h3>
+
+<ul id="historyList"></ul>
+<button onclick="clearHistory()">Clear History</button>
+<section class="tips">
+    <h3>🛡️ Cyber Security Tips</h3>
+
+    <ul>
+        <li>Never share your passwords with anyone.</li>
+        <li>Always check website URLs before clicking.</li>
+        <li>Avoid clicking unknown links in emails.</li>
+        <li>Use strong and unique passwords.</li>
+        <li>Enable Two-Factor Authentication.</li>
+    </ul>
+</section>
+
+    </main>
+
+    <footer>
+        <p>Cyber Security Project | PhishGuard</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
